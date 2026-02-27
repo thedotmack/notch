@@ -1,0 +1,25 @@
+{
+  "name": "notch",
+  "version": "0.1.0",
+  "description": "Schema-less CLI state machine for LLM agents",
+  "type": "module",
+  "bin": {
+    "notch": "./src/notch.ts"
+  },
+  "files": [
+    "src/"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thedotmack/notch"
+  },
+  "keywords": [
+    "state-machine",
+    "cli",
+    "llm",
+    "agent",
+    "schema-less",
+    "append-only"
+  ]
+}

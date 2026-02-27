@@ -1,0 +1,4 @@
+node_modules/
+*.notch_state.json
+.notch_state.json
+.claude/
